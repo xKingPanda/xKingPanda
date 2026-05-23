@@ -1,6 +1,5 @@
-<h1 align="center">
- 👋 Hi, I'm Michael
-</h1>
+
+#👋 Hi, I'm Michael
 <br>
 💻 Aspiring software developer sharing about my journey and learnings in tech<br>
 🏫 Studied Applied Computing and Informatics at University of Nebraska at Omaha<br>
