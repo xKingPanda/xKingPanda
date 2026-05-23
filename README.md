@@ -1,4 +1,6 @@
+<div align="center">
 # 👋 Hi, I'm Michael
+</div>
 💻 Aspiring software developer sharing about my journey and learnings in tech<br>
 🏫 Studied Applied Computing and Informatics at University of Nebraska at Omaha<br>
 🛠️ Building projects that solve real problems and improve everyday workflows<br>
