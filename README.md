@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Michael
 💻 Aspiring software developer sharing about my journey and learnings in tech<br>
 🏫 Studied Applied Computing and Informatics at University of Nebraska at Omaha<br>
-🛠️ Building projects that solve real problems and improve everyday workflows<br>
+🛠️ Building projects that solve problems and improve everyday workflows<br>
 🔍 Exploring software QA, Python automation, web development, and cybersecurity<br>
 🌱 Currently learning secure operations and full-stack web development
 
