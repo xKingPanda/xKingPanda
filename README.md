@@ -15,7 +15,7 @@
 # 📊 GitHub Stats:
 ![](https://streak-stats.demolab.com/?user=xKingPanda&theme=tokyonight&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=xKingPanda&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&layout=compact)<br/>
-![](https://github-readme-stats.shion.dev/api?username=xKingPanda&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
+<!--![](https://github-readme-stats.shion.dev/api?username=xKingPanda&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true)<br/>
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
