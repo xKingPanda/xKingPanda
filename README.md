@@ -7,6 +7,7 @@
 
 # 🛠️ Featured Projects
 
+- **CinderKey** generates passwords offline on Windows and shows how length and character choices affect estimated strength.
 - [Rebind](https://github.com/xKingPanda/Rebind) cleans up broken lines, spacing, and furigana in English and Japanese EPUBs while keeping the original files intact.
 - [Sanctum Loot Forge](https://github.com/xKingPanda/LootForge) lets Diablo IV players build loot filters and test them against sample drops.
 - [Simple XP Tracker](https://github.com/xKingPanda/Simple-XP-Tracker) estimates how many kills and how much time remain until the next level in World of Warcraft: Forever.
